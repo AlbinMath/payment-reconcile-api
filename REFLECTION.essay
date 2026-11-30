@@ -1,0 +1,11 @@
+Q1
+When scaling this service across multiple servers, how would you make an entire payment batch and its idempotency entries atomic?
+
+
+Q2
+How would you expire idempotency records without silently settling a late retry again?
+
+
+Q3
+How would you index invoice matching while keeping tie-breaking deterministic under concurrent payments?
+
