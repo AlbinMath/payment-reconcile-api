@@ -1,6 +1,7 @@
 # Payment Reconciliation (`payment-reconcile-api`) — Project Result
 
 - **Platform**: LeetCode Project Beta (`https://leetcode.com/project/?detail=payment-reconcile-api`)
+- **Report**: [report](https://leetcode.com/project/payment-reconcile-api/report/ekxjt5/)
 - **Language / Runtime**: Python 3.11
 - **Submitted**: Nov 30, 2026 17:35
 - **Time Spent**: 35m 16s
